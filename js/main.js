@@ -1,19 +1,301 @@
+const translations = {
+    ru: {
+        brand: 'NeoFund',
+        mobileWarning: 'Для лучшего опыта используйте альбомную ориентацию или откройте на большем экране',
+        createProject: 'Создать проект',
+        viewProjects: 'Посмотреть проекты',
+        navHome: 'Главная',
+        navProjects: 'Проекты',
+        navAbout: 'О нас',
+        navContact: 'Контакты',
+        navStart: 'Начать',
+        heroLine1: 'Воплоти',
+        heroLine2: 'свою мечту',
+        heroLine3: 'в реальность',
+        heroSubtitle: 'Краудфандинг платформа нового поколения для проектов любого масштаба',
+        statProjects: 'Проектов',
+        statFunded: 'Собрано',
+        statBackers: 'Спонсоров',
+        featuredProjects: 'Избранные проекты',
+        catTech: 'Технологии',
+        catArt: 'Искусство',
+        catDesign: 'Дизайн',
+        catSocial: 'Социальное',
+        catEducation: 'Образование',
+        catEco: 'Экология',
+        project1Title: 'AI Assistant для учебы',
+        project1Desc: 'Инновационный помощник на базе ИИ',
+        project2Title: 'Интерактивная выставка',
+        project2Desc: 'Современное искусство встречает технологии',
+        project3Title: 'Зеленый город',
+        project3Desc: 'Проект городского озеленения',
+        of: 'из',
+        aboutLine1: 'Мы верим',
+        aboutLine2: 'в силу',
+        aboutLine3: 'идей',
+        aboutText: 'NeoFund — это больше чем платформа. Это сообщество единомышленников, которые меняют мир своими идеями.',
+        learnMore: 'Узнать больше',
+        featureTransparency: 'Прозрачность',
+        featureTransparencyDesc: 'Полная отчетность на каждом этапе',
+        featureSecurity: 'Безопасность',
+        featureSecurityDesc: 'Защита средств на всех уровнях',
+        featureSupport: 'Поддержка',
+        featureSupportDesc: 'Помощь на каждом шаге',
+        contactUs: 'Свяжитесь с нами',
+        location: 'Москва, Россия',
+        startProject: 'Начните свой проект',
+        selectCategory: 'Выберите категорию',
+        yourName: 'Ваше имя',
+        submitApplication: 'Отправить заявку',
+        successMessage: 'Заявка отправлена! Мы свяжемся с вами в ближайшее время.'
+    },
+    en: {
+        brand: 'NeoFund',
+        mobileWarning: 'For a better experience, use landscape orientation or open on a larger screen',
+        createProject: 'Create Project',
+        viewProjects: 'View Projects',
+        navHome: 'Home',
+        navProjects: 'Projects',
+        navAbout: 'About',
+        navContact: 'Contact',
+        navStart: 'Get Started',
+        heroLine1: 'Make your',
+        heroLine2: 'dream',
+        heroLine3: 'a reality',
+        heroSubtitle: 'Next-generation crowdfunding platform for projects of any scale',
+        statProjects: 'Projects',
+        statFunded: 'Raised',
+        statBackers: 'Backers',
+        featuredProjects: 'Featured Projects',
+        catTech: 'Technology',
+        catArt: 'Art',
+        catDesign: 'Design',
+        catSocial: 'Social',
+        catEducation: 'Education',
+        catEco: 'Ecology',
+        project1Title: 'AI Study Assistant',
+        project1Desc: 'Innovative AI-powered helper',
+        project2Title: 'Interactive Exhibition',
+        project2Desc: 'Modern art meets technology',
+        project3Title: 'Green City',
+        project3Desc: 'Urban greening project',
+        of: 'of',
+        aboutLine1: 'We believe',
+        aboutLine2: 'in the power',
+        aboutLine3: 'of ideas',
+        aboutText: 'NeoFund is more than a platform. It\'s a community of like-minded people changing the world with their ideas.',
+        learnMore: 'Learn More',
+        featureTransparency: 'Transparency',
+        featureTransparencyDesc: 'Full accountability at every stage',
+        featureSecurity: 'Security',
+        featureSecurityDesc: 'Fund protection at all levels',
+        featureSupport: 'Support',
+        featureSupportDesc: 'Help at every step',
+        contactUs: 'Contact Us',
+        location: 'Moscow, Russia',
+        startProject: 'Start Your Project',
+        selectCategory: 'Select Category',
+        yourName: 'Your Name',
+        submitApplication: 'Submit Application',
+        successMessage: 'Application submitted! We will contact you soon.'
+    },
+    uz: {
+        brand: 'NeoFund',
+        mobileWarning: 'Yaxshi tajriba uchun gorizontal yo\'nalishdan foydalaning yoki kattaroq ekranda oching',
+        createProject: 'Loyiha Yaratish',
+        viewProjects: 'Loyihalarni Ko\'rish',
+        navHome: 'Bosh sahifa',
+        navProjects: 'Loyihalar',
+        navAbout: 'Biz haqimizda',
+        navContact: 'Aloqa',
+        navStart: 'Boshlash',
+        heroLine1: 'O\'z orzuingizni',
+        heroLine2: 'haqiqatga',
+        heroLine3: 'aylantiring',
+        heroSubtitle: 'Har qanday miqyosdagi loyihalar uchun yangi avlod kraudfanding platformasi',
+        statProjects: 'Loyihalar',
+        statFunded: 'Yig\'ilgan',
+        statBackers: 'Homiylar',
+        featuredProjects: 'Tanlangan Loyihalar',
+        catTech: 'Texnologiya',
+        catArt: 'San\'at',
+        catDesign: 'Dizayn',
+        catSocial: 'Ijtimoiy',
+        catEducation: 'Ta\'lim',
+        catEco: 'Ekologiya',
+        project1Title: 'O\'qish uchun AI Yordamchi',
+        project1Desc: 'AI asosidagi innovatsion yordamchi',
+        project2Title: 'Interaktiv Ko\'rgazma',
+        project2Desc: 'Zamonaviy san\'at texnologiya bilan uchrashadi',
+        project3Title: 'Yashil Shahar',
+        project3Desc: 'Shahar ko\'kalamzorlashtirish loyihasi',
+        of: 'dan',
+        aboutLine1: 'Biz ishonadi',
+        aboutLine2: 'g\'oyalarning',
+        aboutLine3: 'kuchiga',
+        aboutText: 'NeoFund - bu platformadan ko\'proq narsa. Bu o\'z g\'oyalari bilan dunyoni o\'zgartiruvchi hamfikrlar jamoasidir.',
+        learnMore: 'Batafsil',
+        featureTransparency: 'Shaffoflik',
+        featureTransparencyDesc: 'Har bir bosqichda to\'liq hisobdorlik',
+        featureSecurity: 'Xavfsizlik',
+        featureSecurityDesc: 'Barcha darajada mablag\'larni himoya qilish',
+        featureSupport: 'Qo\'llab-quvvatlash',
+        featureSupportDesc: 'Har bir qadamda yordam',
+        contactUs: 'Biz bilan bog\'laning',
+        location: 'Moskva, Rossiya',
+        startProject: 'Loyihangizni boshlang',
+        selectCategory: 'Kategoriyani tanlang',
+        yourName: 'Ismingiz',
+        submitApplication: 'Arizani yuborish',
+        successMessage: 'Ariza yuborildi! Tez orada siz bilan bog\'lanamiz.'
+    }
+};
+
+// ===== ГЛАВНЫЙ КЛАСС ПРИЛОЖЕНИЯ =====
 class NeoFundApp {
     constructor() {
         this.currentSection = 0;
         this.totalSections = document.querySelectorAll('.section').length;
         this.isScrolling = false;
-        this.scrollDelay = 800;
+        this.scrollDelay = 1000; // Увеличено для более плавной анимации
+        this.currentLang = localStorage.getItem('language') || 'ru';
+        this.currentTheme = localStorage.getItem('theme') || 'dark';
         
         this.init();
     }
     
     init() {
+        this.initTheme();
+        this.initLanguage();
+        this.initParticles();
         this.setupEventListeners();
         this.updateNavigation();
         this.initSlider();
         this.initForm();
         this.initMenu();
+    }
+    
+    // ===== ИНИЦИАЛИЗАЦИЯ ТЕМЫ =====
+    initTheme() {
+        document.body.setAttribute('data-theme', this.currentTheme);
+        this.updateThemeIcon();
+        
+        const themeToggle = document.getElementById('themeToggle');
+        if (themeToggle) {
+            themeToggle.addEventListener('click', () => this.toggleTheme());
+        }
+    }
+    
+    toggleTheme() {
+        this.currentTheme = this.currentTheme === 'dark' ? 'light' : 'dark';
+        document.body.setAttribute('data-theme', this.currentTheme);
+        localStorage.setItem('theme', this.currentTheme);
+        this.updateThemeIcon();
+    }
+    
+    updateThemeIcon() {
+        const darkIcon = document.querySelector('.theme-icon--dark');
+        const lightIcon = document.querySelector('.theme-icon--light');
+        
+        if (this.currentTheme === 'dark') {
+            if (darkIcon) darkIcon.style.display = 'block';
+            if (lightIcon) lightIcon.style.display = 'none';
+        } else {
+            if (darkIcon) darkIcon.style.display = 'none';
+            if (lightIcon) lightIcon.style.display = 'block';
+        }
+    }
+    
+    // ===== ИНИЦИАЛИЗАЦИЯ ЯЗЫКА =====
+    initLanguage() {
+        this.updateLanguage();
+        
+        const langToggle = document.getElementById('langToggle');
+        const langDropdown = document.getElementById('langDropdown');
+        const langOptions = document.querySelectorAll('.lang-option');
+        
+        if (langToggle && langDropdown) {
+            langToggle.addEventListener('click', (e) => {
+                e.stopPropagation();
+                langDropdown.classList.toggle('active');
+            });
+            
+            document.addEventListener('click', (e) => {
+                if (!langToggle.contains(e.target) && !langDropdown.contains(e.target)) {
+                    langDropdown.classList.remove('active');
+                }
+            });
+        }
+        
+        langOptions.forEach(option => {
+            option.addEventListener('click', () => {
+                const lang = option.getAttribute('data-lang');
+                this.setLanguage(lang);
+                langDropdown.classList.remove('active');
+            });
+        });
+    }
+    
+    setLanguage(lang) {
+        this.currentLang = lang;
+        localStorage.setItem('language', lang);
+        this.updateLanguage();
+    }
+    
+    updateLanguage() {
+        const elements = document.querySelectorAll('[data-i18n]');
+        const currentLangBtn = document.getElementById('currentLang');
+        
+        elements.forEach(el => {
+            const key = el.getAttribute('data-i18n');
+            if (translations[this.currentLang] && translations[this.currentLang][key]) {
+                if (el.tagName === 'INPUT' && el.type !== 'submit') {
+                    el.placeholder = translations[this.currentLang][key];
+                } else {
+                    el.textContent = translations[this.currentLang][key];
+                }
+            }
+        });
+        
+        if (currentLangBtn) {
+            currentLangBtn.textContent = this.currentLang.toUpperCase();
+        }
+        
+        // Обновляем активную опцию
+        document.querySelectorAll('.lang-option').forEach(option => {
+            if (option.getAttribute('data-lang') === this.currentLang) {
+                option.classList.add('active');
+            } else {
+                option.classList.remove('active');
+            }
+        });
+    }
+    
+    // ===== ИНИЦИАЛИЗАЦИЯ ЧАСТИЦ =====
+    initParticles() {
+        const particlesContainer = document.getElementById('particles');
+        if (!particlesContainer) return;
+        
+        const particleCount = 50;
+        
+        for (let i = 0; i < particleCount; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            
+            // Случайные параметры
+            const size = Math.random() * 3 + 1;
+            const left = Math.random() * 100;
+            const duration = Math.random() * 20 + 10;
+            const delay = Math.random() * 5;
+            
+            particle.style.width = `${size}px`;
+            particle.style.height = `${size}px`;
+            particle.style.left = `${left}%`;
+            particle.style.animationDuration = `${duration}s`;
+            particle.style.animationDelay = `${delay}s`;
+            
+            particlesContainer.appendChild(particle);
+        }
     }
     
     // ===== НАСТРОЙКА СЛУШАТЕЛЕЙ СОБЫТИЙ =====
@@ -47,8 +329,17 @@ class NeoFundApp {
             btn.addEventListener('click', () => this.goToSection(4));
         });
         
-        document.querySelectorAll('.cta').forEach(btn => {
-            btn.addEventListener('click', () => this.goToSection(4));
+        document.querySelectorAll('.btn--primary, .btn--glass').forEach(btn => {
+            if (btn.textContent.includes(translations[this.currentLang].createProject) || 
+                btn.textContent.includes(translations[this.currentLang].viewProjects)) {
+                btn.addEventListener('click', () => {
+                    if (btn.textContent.includes(translations[this.currentLang].createProject)) {
+                        this.goToSection(4);
+                    } else {
+                        this.goToSection(1);
+                    }
+                });
+            }
         });
     }
     
@@ -64,9 +355,9 @@ class NeoFundApp {
         
         const delta = e.deltaY;
         
-        if (delta > 50) {
+        if (delta > 30) {
             this.nextSection();
-        } else if (delta < -50) {
+        } else if (delta < -30) {
             this.prevSection();
         }
     }
@@ -103,7 +394,7 @@ class NeoFundApp {
         }
     }
     
-    // ===== НАВИГАЦИЯ ПО СЕКЦИЯМ =====
+    // ===== НАВИГАЦИЯ ПО СЕКЦИЯМ (ИСПРАВЛЕНО ДЕРГАНИЕ) =====
     nextSection() {
         if (this.currentSection < this.totalSections - 1) {
             this.goToSection(this.currentSection + 1);
@@ -138,12 +429,16 @@ class NeoFundApp {
             sections[oldSection].classList.add('section--prev');
         }
         
-        // Активируем новую секцию
-        this.currentSection = index;
-        sections[index].classList.add('section--active');
-        
-        // Обновляем навигацию
-        this.updateNavigation();
+        // Небольшая задержка для применения класса направления
+        setTimeout(() => {
+            // Активируем новую секцию
+            this.currentSection = index;
+            sections[index].classList.add('section--active');
+            sections[index].classList.remove('section--next', 'section--prev');
+            
+            // Обновляем навигацию
+            this.updateNavigation();
+        }, 50);
         
         // Убираем классы направления после анимации
         setTimeout(() => {
@@ -196,31 +491,31 @@ class NeoFundApp {
         
         const projects = [
             {
-                category: 'Технологии',
-                title: 'AI Assistant для учебы',
-                description: 'Инновационный помощник на базе ИИ',
+                category: translations[this.currentLang].catTech,
+                title: translations[this.currentLang].project1Title,
+                description: translations[this.currentLang].project1Desc,
                 funded: '$75,000',
                 goal: '$100,000',
                 progress: 75
             },
             {
-                category: 'Искусство',
-                title: 'Интерактивная выставка',
-                description: 'Современное искусство встречает технологии',
+                category: translations[this.currentLang].catArt,
+                title: translations[this.currentLang].project2Title,
+                description: translations[this.currentLang].project2Desc,
                 funded: '$120,000',
                 goal: '$200,000',
                 progress: 60
             },
             {
-                category: 'Экология',
-                title: 'Зеленый город',
-                description: 'Проект городского озеленения',
+                category: translations[this.currentLang].catEco,
+                title: translations[this.currentLang].project3Title,
+                description: translations[this.currentLang].project3Desc,
                 funded: '$45,000',
                 goal: '$50,000',
                 progress: 90
             },
             {
-                category: 'Образование',
+                category: translations[this.currentLang].catEducation,
                 title: 'Школа будущего',
                 description: 'Новый подход к образованию',
                 funded: '$85,000',
@@ -252,37 +547,21 @@ class NeoFundApp {
                 
                 // Обновляем левую карточку
                 if (cards[0]) {
-                    updateCard(cards[0], projects[leftIndex]);
+                    this.updateCard(cards[0], projects[leftIndex]);
                 }
                 
                 // Обновляем центральную карточку
                 if (cards[1]) {
-                    updateCard(cards[1], projects[centerIndex]);
+                    this.updateCard(cards[1], projects[centerIndex]);
                 }
                 
                 // Обновляем правую карточку
                 if (cards[2]) {
-                    updateCard(cards[2], projects[rightIndex]);
+                    this.updateCard(cards[2], projects[rightIndex]);
                 }
                 
                 track.style.opacity = '1';
             }, 300);
-        };
-        
-        const updateCard = (card, project) => {
-            const category = card.querySelector('.project-card__category');
-            const title = card.querySelector('.project-card__title');
-            const description = card.querySelector('.project-card__description');
-            const funded = card.querySelector('.progress-info__funded');
-            const goal = card.querySelector('.progress-info__goal');
-            const progressBar = card.querySelector('.progress-bar__fill');
-            
-            if (category) category.textContent = project.category;
-            if (title) title.textContent = project.title;
-            if (description) description.textContent = project.description;
-            if (funded) funded.textContent = project.funded;
-            if (goal) goal.textContent = `из ${project.goal}`;
-            if (progressBar) progressBar.style.width = `${project.progress}%`;
         };
         
         nextBtn.addEventListener('click', () => {
@@ -296,6 +575,22 @@ class NeoFundApp {
         });
     }
     
+    updateCard(card, project) {
+        const category = card.querySelector('.project-card__category');
+        const title = card.querySelector('.project-card__title');
+        const description = card.querySelector('.project-card__description');
+        const funded = card.querySelector('.progress-info__funded');
+        const goal = card.querySelector('.progress-info__goal');
+        const progressBar = card.querySelector('.progress-bar__fill');
+        
+        if (category) category.textContent = project.category;
+        if (title) title.textContent = project.title;
+        if (description) description.textContent = project.description;
+        if (funded) funded.textContent = project.funded;
+        if (goal) goal.textContent = `${translations[this.currentLang].of} ${project.goal}`;
+        if (progressBar) progressBar.style.width = `${project.progress}%`;
+    }
+    
     // ===== ИНИЦИАЛИЗАЦИЯ ФОРМЫ =====
     initForm() {
         const form = document.querySelector('.project-form');
@@ -307,8 +602,6 @@ class NeoFundApp {
             card.addEventListener('click', () => {
                 const input = card.querySelector('input');
                 input.checked = !input.checked;
-                
-                // Триггерим событие change для визуального обновления
                 input.dispatchEvent(new Event('change'));
             });
         });
@@ -316,7 +609,6 @@ class NeoFundApp {
         // Обработка полей ввода
         const inputs = form.querySelectorAll('input[type="text"], input[type="email"]');
         inputs.forEach(input => {
-            // Проверяем валидность при вводе
             input.addEventListener('input', () => {
                 if (input.value.trim()) {
                     input.setAttribute('valid', '');
@@ -325,12 +617,10 @@ class NeoFundApp {
                 }
             });
             
-            // Фикс для автозаполнения
             input.addEventListener('blur', () => {
                 if (input.value.trim()) {
                     input.setAttribute('valid', '');
                 }
-                // Возвращаем скролл на место (фикс для мобильных)
                 window.scrollTo(0, 0);
             });
         });
@@ -346,26 +636,14 @@ class NeoFundApp {
                 email: formData.get('email') || document.getElementById('email').value
             };
             
-            // Собираем выбранные категории
             document.querySelectorAll('.checkbox-card input:checked').forEach(input => {
                 data.categories.push(input.value);
             });
             
             console.log('Отправка формы:', data);
             
-            // Здесь будет отправка на backend Django
-            // fetch('/api/submit-project/', {
-            //     method: 'POST',
-            //     headers: {
-            //         'Content-Type': 'application/json',
-            //     },
-            //     body: JSON.stringify(data)
-            // })
+            this.showNotification(translations[this.currentLang].successMessage);
             
-            // Показываем уведомление об успехе
-            this.showNotification('Заявка отправлена! Мы свяжемся с вами в ближайшее время.');
-            
-            // Очищаем форму
             form.reset();
             inputs.forEach(input => input.removeAttribute('valid'));
         });
@@ -380,13 +658,11 @@ class NeoFundApp {
         
         if (!menuToggle || !menu) return;
         
-        // Открытие меню
         menuToggle.addEventListener('click', () => {
             menu.classList.add('active');
             document.body.style.overflow = 'hidden';
         });
         
-        // Закрытие меню
         const closeMenu = () => {
             menu.classList.remove('active');
             document.body.style.overflow = '';
@@ -396,7 +672,6 @@ class NeoFundApp {
             menuClose.addEventListener('click', closeMenu);
         }
         
-        // Переход по пунктам меню
         menuLinks.forEach((link, index) => {
             link.addEventListener('click', (e) => {
                 e.preventDefault();
@@ -406,7 +681,6 @@ class NeoFundApp {
             });
         });
         
-        // Закрытие по ESC
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape' && menu.classList.contains('active')) {
                 closeMenu();
@@ -416,7 +690,6 @@ class NeoFundApp {
     
     // ===== УВЕДОМЛЕНИЯ =====
     showNotification(message) {
-        // Создаем элемент уведомления
         const notification = document.createElement('div');
         notification.className = 'notification';
         notification.innerHTML = `
@@ -428,7 +701,6 @@ class NeoFundApp {
             </div>
         `;
         
-        // Добавляем стили, если их еще нет
         if (!document.querySelector('#notification-styles')) {
             const style = document.createElement('style');
             style.id = 'notification-styles';
@@ -476,7 +748,6 @@ class NeoFundApp {
         
         document.body.appendChild(notification);
         
-        // Удаляем через 3 секунды
         setTimeout(() => {
             notification.style.animation = 'slideInRight 0.4s cubic-bezier(0.4, 0, 0.2, 1) reverse';
             setTimeout(() => {
@@ -486,50 +757,16 @@ class NeoFundApp {
     }
 }
 
-// ===== ДОПОЛНИТЕЛЬНЫЕ УТИЛИТЫ =====
-
-// Плавная прокрутка для якорных ссылок
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-        }
-    });
-});
-
-// Анимация при скролле (для элементов с data-animate)
-const observeElements = () => {
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.style.opacity = '1';
-                entry.target.style.transform = 'translateY(0)';
-            }
-        });
-    }, {
-        threshold: 0.1
-    });
-    
-    document.querySelectorAll('[data-animate]').forEach(el => {
-        observer.observe(el);
-    });
-};
-
-// Параллакс эффект для мыши
+// ===== ПАРАЛЛАКС ЭФФЕКТ ДЛЯ МЫШИ =====
 const initParallax = () => {
-    const parallaxElements = document.querySelectorAll('.neon-circle, .glass-card');
+    const parallaxElements = document.querySelectorAll('.neon-circle, .glass-card, .neon-shape');
     
     document.addEventListener('mousemove', (e) => {
         const mouseX = e.clientX / window.innerWidth;
         const mouseY = e.clientY / window.innerHeight;
         
         parallaxElements.forEach((el, index) => {
-            const speed = (index + 1) * 10;
+            const speed = (index + 1) * 5;
             const x = (mouseX - 0.5) * speed;
             const y = (mouseY - 0.5) * speed;
             
@@ -538,12 +775,11 @@ const initParallax = () => {
     });
 };
 
-// Обработка изменения размера окна
+// ===== ОБРАБОТКА ИЗМЕНЕНИЯ РАЗМЕРА ОКНА =====
 let resizeTimer;
 window.addEventListener('resize', () => {
     clearTimeout(resizeTimer);
     resizeTimer = setTimeout(() => {
-        // Пересчитываем позиции элементов
         if (window.app) {
             window.app.updateNavigation();
         }
@@ -552,34 +788,14 @@ window.addEventListener('resize', () => {
 
 // ===== ИНИЦИАЛИЗАЦИЯ ПРИ ЗАГРУЗКЕ =====
 document.addEventListener('DOMContentLoaded', () => {
-    // Инициализируем главное приложение
     window.app = new NeoFundApp();
-    
-    // Инициализируем дополнительные функции
-    observeElements();
     initParallax();
     
-    // Показываем приветственное сообщение в консоли
     console.log('%c🚀 NeoFund Platform', 'font-size: 24px; font-weight: bold; background: linear-gradient(135deg, #00f0ff, #7b2ff7); -webkit-background-clip: text; -webkit-text-fill-color: transparent;');
     console.log('%c✨ Создано с использованием современных веб-технологий', 'font-size: 14px; color: #00f0ff;');
 });
 
-// ===== ПРЕДЗАГРУЗКА ИЗОБРАЖЕНИЙ =====
-const preloadImages = () => {
-    const images = [
-        // Добавьте пути к изображениям, которые нужно предзагрузить
-    ];
-    
-    images.forEach(src => {
-        const img = new Image();
-        img.src = src;
-    });
-};
-
-// Запускаем предзагрузку
-preloadImages();
-
-// Предотвращаем дефолтное поведение для touch событий на iOS
+// ===== ПРЕДОТВРАЩЕНИЕ ЗУМА НА iOS =====
 document.addEventListener('touchmove', (e) => {
     if (e.scale !== 1) {
         e.preventDefault();

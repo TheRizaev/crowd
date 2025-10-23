@@ -11,15 +11,50 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
-<body>
+<body data-theme="dark">
+    <!-- Анимированный фон с частицами -->
+    <div class="animated-background">
+        <div class="gradient-orb gradient-orb--1"></div>
+        <div class="gradient-orb gradient-orb--2"></div>
+        <div class="gradient-orb gradient-orb--3"></div>
+        <div class="particles-container" id="particles"></div>
+    </div>
+
+    <!-- Переключатели темы и языка -->
+    <div class="theme-switcher">
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="theme-icon theme-icon--dark">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="theme-icon theme-icon--light" style="display: none;">
+                <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72 1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+        </button>
+        
+        <div class="lang-selector">
+            <button class="lang-btn" id="langToggle" aria-label="Change language">
+                <span id="currentLang">RU</span>
+            </button>
+            <div class="lang-dropdown" id="langDropdown">
+                <div class="lang-option active" data-lang="ru">Русский</div>
+                <div class="lang-option" data-lang="en">English</div>
+                <div class="lang-option" data-lang="uz">O'zbek</div>
+            </div>
+        </div>
+    </div>
+
     <!-- Notification для мобильных устройств -->
     <div class="mobile-notification">
         <div class="mobile-notification__content">
             <div class="mobile-notification__logo">
-                <div class="logo-icon">NF</div>
-                <span>NeoFund</span>
+                <div class="logo-icon">
+                    <!-- Здесь можно добавить изображение лого -->
+                    NF
+                </div>
+                <span data-i18n="brand">NeoFund</span>
             </div>
-            <p class="mobile-notification__message">
+            <p class="mobile-notification__message" data-i18n="mobileWarning">
                 Для лучшего опыта используйте альбомную ориентацию или откройте на большем экране
             </p>
         </div>
@@ -29,12 +64,15 @@
     <header class="header">
         <div class="header__container">
             <a href="#" class="header__logo">
-                <div class="logo-icon">NF</div>
-                <span>NeoFund</span>
+                <div class="logo-icon">
+                    <!-- Здесь можно добавить изображение лого -->
+                    NF
+                </div>
+                <span data-i18n="brand">NeoFund</span>
             </a>
             
             <button class="header__cta" data-action="start-project">
-                <span>Создать проект</span>
+                <span data-i18n="createProject">Создать проект</span>
                 <div class="cta__glow"></div>
             </button>
             
@@ -52,23 +90,23 @@
         <ul class="side-nav__list">
             <li class="side-nav__item active" data-section="0">
                 <span class="side-nav__number">01</span>
-                <span class="side-nav__label">Главная</span>
+                <span class="side-nav__label" data-i18n="navHome">Главная</span>
             </li>
             <li class="side-nav__item" data-section="1">
                 <span class="side-nav__number">02</span>
-                <span class="side-nav__label">Проекты</span>
+                <span class="side-nav__label" data-i18n="navProjects">Проекты</span>
             </li>
             <li class="side-nav__item" data-section="2">
                 <span class="side-nav__number">03</span>
-                <span class="side-nav__label">О нас</span>
+                <span class="side-nav__label" data-i18n="navAbout">О нас</span>
             </li>
             <li class="side-nav__item" data-section="3">
                 <span class="side-nav__number">04</span>
-                <span class="side-nav__label">Контакты</span>
+                <span class="side-nav__label" data-i18n="navContact">Контакты</span>
             </li>
             <li class="side-nav__item" data-section="4">
                 <span class="side-nav__number">05</span>
-                <span class="side-nav__label">Начать</span>
+                <span class="side-nav__label" data-i18n="navStart">Начать</span>
             </li>
         </ul>
     </nav>
@@ -82,46 +120,47 @@
                 <div class="section__content">
                     <div class="hero">
                         <div class="hero__background">
-                            <div class="neon-circle neon-circle--1"></div>
-                            <div class="neon-circle neon-circle--2"></div>
-                            <div class="neon-circle neon-circle--3"></div>
+                            <!-- Декоративные кружки с возможностью добавления изображений -->
+                            <div class="neon-circle neon-circle--1" data-image-placeholder="circle1"></div>
+                            <div class="neon-circle neon-circle--2" data-image-placeholder="circle2"></div>
+                            <div class="neon-circle neon-circle--3" data-image-placeholder="circle3"></div>
                         </div>
                         
                         <div class="hero__content">
                             <h1 class="hero__title">
-                                <span class="hero__title-line" data-animate>Воплоти</span>
-                                <span class="hero__title-line" data-animate>свою мечту</span>
-                                <span class="hero__title-line" data-animate>в реальность</span>
+                                <span class="hero__title-line" data-animate data-i18n="heroLine1">Воплоти</span>
+                                <span class="hero__title-line" data-animate data-i18n="heroLine2">свою мечту</span>
+                                <span class="hero__title-line" data-animate data-i18n="heroLine3">в реальность</span>
                             </h1>
                             
-                            <p class="hero__subtitle" data-animate>
+                            <p class="hero__subtitle" data-animate data-i18n="heroSubtitle">
                                 Краудфандинг платформа нового поколения для проектов любого масштаба
                             </p>
                             
                             <div class="hero__actions" data-animate>
                                 <button class="btn btn--primary">
-                                    <span>Создать проект</span>
+                                    <span data-i18n="createProject">Создать проект</span>
                                     <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
                                         <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                                     </svg>
                                 </button>
                                 <button class="btn btn--glass">
-                                    <span>Посмотреть проекты</span>
+                                    <span data-i18n="viewProjects">Посмотреть проекты</span>
                                 </button>
                             </div>
                             
                             <div class="hero__stats" data-animate>
                                 <div class="stat-card">
                                     <div class="stat-card__value">5000+</div>
-                                    <div class="stat-card__label">Проектов</div>
+                                    <div class="stat-card__label" data-i18n="statProjects">Проектов</div>
                                 </div>
                                 <div class="stat-card">
                                     <div class="stat-card__value">$50M+</div>
-                                    <div class="stat-card__label">Собрано</div>
+                                    <div class="stat-card__label" data-i18n="statFunded">Собрано</div>
                                 </div>
                                 <div class="stat-card">
                                     <div class="stat-card__value">150K+</div>
-                                    <div class="stat-card__label">Спонсоров</div>
+                                    <div class="stat-card__label" data-i18n="statBackers">Спонсоров</div>
                                 </div>
                             </div>
                         </div>
@@ -129,6 +168,8 @@
                         <div class="hero__visual">
                             <div class="glass-card glass-card--float">
                                 <div class="glass-card__glow"></div>
+                                <!-- Здесь можно добавить изображение -->
+                                <!-- <img class="glass-card__image" src="images/hero-visual.jpg" alt="Visual"> -->
                             </div>
                         </div>
                     </div>
@@ -139,7 +180,7 @@
             <section class="section" data-section="1">
                 <div class="section__content">
                     <div class="projects">
-                        <h2 class="section-title">Избранные проекты</h2>
+                        <h2 class="section-title" data-i18n="featuredProjects">Избранные проекты</h2>
                         
                         <div class="projects__slider">
                             <button class="slider-btn slider-btn--prev" aria-label="Previous">
@@ -151,51 +192,55 @@
                             <div class="projects__track">
                                 <div class="project-card project-card--left">
                                     <div class="project-card__image">
-                                        <div class="project-card__category">Технологии</div>
+                                        <!-- Здесь можно добавить изображение проекта -->
+                                        <img src="images/hero-visual.jpg" alt="Project">
+                                        <div class="project-card__category" data-i18n="catTech">Технологии</div>
                                     </div>
-                                    <h3 class="project-card__title">AI Assistant для учебы</h3>
-                                    <p class="project-card__description">Инновационный помощник на базе ИИ</p>
+                                    <h3 class="project-card__title" data-i18n="project1Title">AI Assistant для учебы</h3>
+                                    <p class="project-card__description" data-i18n="project1Desc">Инновационный помощник на базе ИИ</p>
                                     <div class="project-card__progress">
                                         <div class="progress-bar">
                                             <div class="progress-bar__fill" style="width: 75%"></div>
                                         </div>
                                         <div class="progress-info">
                                             <span class="progress-info__funded">$75,000</span>
-                                            <span class="progress-info__goal">из $100,000</span>
+                                            <span class="progress-info__goal" data-i18n="of">из $100,000</span>
                                         </div>
                                     </div>
                                 </div>
                                 
                                 <div class="project-card project-card--center">
                                     <div class="project-card__image project-card__image--featured">
-                                        <div class="project-card__category">Искусство</div>
+                                        <!-- Здесь можно добавить изображение проекта -->
+                                        <div class="project-card__category" data-i18n="catArt">Искусство</div>
                                     </div>
-                                    <h3 class="project-card__title">Интерактивная выставка</h3>
-                                    <p class="project-card__description">Современное искусство встречает технологии</p>
+                                    <h3 class="project-card__title" data-i18n="project2Title">Интерактивная выставка</h3>
+                                    <p class="project-card__description" data-i18n="project2Desc">Современное искусство встречает технологии</p>
                                     <div class="project-card__progress">
                                         <div class="progress-bar">
                                             <div class="progress-bar__fill" style="width: 60%"></div>
                                         </div>
                                         <div class="progress-info">
                                             <span class="progress-info__funded">$120,000</span>
-                                            <span class="progress-info__goal">из $200,000</span>
+                                            <span class="progress-info__goal" data-i18n="of">из $200,000</span>
                                         </div>
                                     </div>
                                 </div>
                                 
                                 <div class="project-card project-card--right">
                                     <div class="project-card__image">
-                                        <div class="project-card__category">Экология</div>
+                                        <!-- Здесь можно добавить изображение проекта -->
+                                        <div class="project-card__category" data-i18n="catEco">Экология</div>
                                     </div>
-                                    <h3 class="project-card__title">Зеленый город</h3>
-                                    <p class="project-card__description">Проект городского озеленения</p>
+                                    <h3 class="project-card__title" data-i18n="project3Title">Зеленый город</h3>
+                                    <p class="project-card__description" data-i18n="project3Desc">Проект городского озеленения</p>
                                     <div class="project-card__progress">
                                         <div class="progress-bar">
                                             <div class="progress-bar__fill" style="width: 90%"></div>
                                         </div>
                                         <div class="progress-info">
                                             <span class="progress-info__funded">$45,000</span>
-                                            <span class="progress-info__goal">из $50,000</span>
+                                            <span class="progress-info__goal" data-i18n="of">из $50,000</span>
                                         </div>
                                     </div>
                                 </div>
@@ -216,24 +261,25 @@
                 <div class="section__content">
                     <div class="about">
                         <div class="about__decoration">
-                            <div class="neon-shape neon-shape--1"></div>
-                            <div class="neon-shape neon-shape--2"></div>
+                            <!-- Декоративные фигуры с возможностью добавления изображений -->
+                            <div class="neon-shape neon-shape--1" data-image-placeholder="shape1"></div>
+                            <div class="neon-shape neon-shape--2" data-image-placeholder="shape2"></div>
                         </div>
                         
                         <div class="about__content">
                             <h2 class="section-title">
-                                Мы верим<br>
-                                в силу<br>
-                                идей
+                                <span data-i18n="aboutLine1">Мы верим</span><br>
+                                <span data-i18n="aboutLine2">в силу</span><br>
+                                <span data-i18n="aboutLine3">идей</span>
                             </h2>
                             
-                            <p class="about__text">
+                            <p class="about__text" data-i18n="aboutText">
                                 NeoFund — это больше чем платформа. Это сообщество единомышленников, 
                                 которые меняют мир своими идеями.
                             </p>
                             
                             <button class="btn btn--outline">
-                                <span>Узнать больше</span>
+                                <span data-i18n="learnMore">Узнать больше</span>
                                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
                                     <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                                 </svg>
@@ -243,12 +289,13 @@
                         <div class="about__features">
                             <div class="feature-card">
                                 <div class="feature-card__icon">
+                                    <!-- Здесь можно добавить изображение иконки -->
                                     <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
                                         <path d="M16 4L20 12L28 14L22 20L24 28L16 24L8 28L10 20L4 14L12 12L16 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                                     </svg>
                                 </div>
-                                <h3>Прозрачность</h3>
-                                <p>Полная отчетность на каждом этапе</p>
+                                <h3 data-i18n="featureTransparency">Прозрачность</h3>
+                                <p data-i18n="featureTransparencyDesc">Полная отчетность на каждом этапе</p>
                             </div>
                             
                             <div class="feature-card">
@@ -258,8 +305,8 @@
                                         <path d="M16 12V16L20 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                                     </svg>
                                 </div>
-                                <h3>Безопасность</h3>
-                                <p>Защита средств на всех уровнях</p>
+                                <h3 data-i18n="featureSecurity">Безопасность</h3>
+                                <p data-i18n="featureSecurityDesc">Защита средств на всех уровнях</p>
                             </div>
                             
                             <div class="feature-card">
@@ -269,8 +316,8 @@
                                         <path d="M16 4V8M16 24V28M28 16H24M8 16H4M24.97 24.97L22.14 22.14M9.86 9.86L7.03 7.03M24.97 7.03L22.14 9.86M9.86 22.14L7.03 24.97" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                                     </svg>
                                 </div>
-                                <h3>Поддержка</h3>
-                                <p>Помощь на каждом шаге</p>
+                                <h3 data-i18n="featureSupport">Поддержка</h3>
+                                <p data-i18n="featureSupportDesc">Помощь на каждом шаге</p>
                             </div>
                         </div>
                     </div>
@@ -284,7 +331,7 @@
                         <div class="contact__background"></div>
                         
                         <div class="contact__modal">
-                            <h2 class="contact__title">Свяжитесь с нами</h2>
+                            <h2 class="contact__title" data-i18n="contactUs">Свяжитесь с нами</h2>
                             
                             <div class="contact__info">
                                 <a href="mailto:hello@neofund.io" class="contact__link">
@@ -307,7 +354,7 @@
                                         <path d="M10 10C11.1046 10 12 9.10457 12 8C12 6.89543 11.1046 6 10 6C8.89543 6 8 6.89543 8 8C8 9.10457 8.89543 10 10 10Z" stroke="currentColor" stroke-width="1.5"/>
                                         <path d="M10 18C10 18 16 13 16 8C16 4.68629 13.3137 2 10 2C6.68629 2 4 4.68629 4 8C4 13 10 18 10 18Z" stroke="currentColor" stroke-width="1.5"/>
                                     </svg>
-                                    Москва, Россия
+                                    <span data-i18n="location">Москва, Россия</span>
                                 </div>
                             </div>
                             
@@ -338,11 +385,11 @@
             <section class="section" data-section="4">
                 <div class="section__content">
                     <div class="get-started">
-                        <h2 class="section-title">Начните свой проект</h2>
+                        <h2 class="section-title" data-i18n="startProject">Начните свой проект</h2>
                         
                         <form class="project-form">
                             <div class="form-group">
-                                <h3 class="form-group__title">Выберите категорию</h3>
+                                <h3 class="form-group__title" data-i18n="selectCategory">Выберите категорию</h3>
                                 <div class="checkbox-grid">
                                     <label class="checkbox-card">
                                         <input type="checkbox" name="category" value="tech">
@@ -351,7 +398,7 @@
                                                 <path d="M13 4L6 11L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                                             </svg>
                                         </span>
-                                        <span class="checkbox-card__label">Технологии</span>
+                                        <span class="checkbox-card__label" data-i18n="catTech">Технологии</span>
                                     </label>
                                     
                                     <label class="checkbox-card">
@@ -361,7 +408,7 @@
                                                 <path d="M13 4L6 11L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                                             </svg>
                                         </span>
-                                        <span class="checkbox-card__label">Искусство</span>
+                                        <span class="checkbox-card__label" data-i18n="catArt">Искусство</span>
                                     </label>
                                     
                                     <label class="checkbox-card">
@@ -371,7 +418,7 @@
                                                 <path d="M13 4L6 11L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                                             </svg>
                                         </span>
-                                        <span class="checkbox-card__label">Дизайн</span>
+                                        <span class="checkbox-card__label" data-i18n="catDesign">Дизайн</span>
                                     </label>
                                     
                                     <label class="checkbox-card">
@@ -381,7 +428,7 @@
                                                 <path d="M13 4L6 11L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                                             </svg>
                                         </span>
-                                        <span class="checkbox-card__label">Социальное</span>
+                                        <span class="checkbox-card__label" data-i18n="catSocial">Социальное</span>
                                     </label>
                                     
                                     <label class="checkbox-card">
@@ -391,7 +438,7 @@
                                                 <path d="M13 4L6 11L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                                             </svg>
                                         </span>
-                                        <span class="checkbox-card__label">Образование</span>
+                                        <span class="checkbox-card__label" data-i18n="catEducation">Образование</span>
                                     </label>
                                     
                                     <label class="checkbox-card">
@@ -401,7 +448,7 @@
                                                 <path d="M13 4L6 11L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                                             </svg>
                                         </span>
-                                        <span class="checkbox-card__label">Экология</span>
+                                        <span class="checkbox-card__label" data-i18n="catEco">Экология</span>
                                     </label>
                                 </div>
                             </div>
@@ -410,7 +457,7 @@
                                 <div class="input-row">
                                     <div class="input-field">
                                         <input type="text" id="name" required>
-                                        <label for="name">Ваше имя</label>
+                                        <label for="name" data-i18n="yourName">Ваше имя</label>
                                         <div class="input-field__line"></div>
                                     </div>
                                     
@@ -423,7 +470,7 @@
                             </div>
                             
                             <button type="submit" class="btn btn--primary btn--large">
-                                <span>Отправить заявку</span>
+                                <span data-i18n="submitApplication">Отправить заявку</span>
                                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
                                     <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                                 </svg>
@@ -436,7 +483,7 @@
         </div>
     </div>
 
-    <!-- Полноэкранное меню -->
+    <!-- Полноэкранное меню (БЕЗ ЦИФР) -->
     <div class="fullscreen-menu">
         <button class="fullscreen-menu__close" aria-label="Close menu">
             <span></span>
@@ -445,24 +492,19 @@
         
         <nav class="fullscreen-menu__nav">
             <a href="#" class="fullscreen-menu__link" data-menu-section="0">
-                <span class="fullscreen-menu__number">01</span>
-                <span class="fullscreen-menu__text">Главная</span>
+                <span class="fullscreen-menu__text" data-i18n="navHome">Главная</span>
             </a>
             <a href="#" class="fullscreen-menu__link" data-menu-section="1">
-                <span class="fullscreen-menu__number">02</span>
-                <span class="fullscreen-menu__text">Проекты</span>
+                <span class="fullscreen-menu__text" data-i18n="navProjects">Проекты</span>
             </a>
             <a href="#" class="fullscreen-menu__link active" data-menu-section="2">
-                <span class="fullscreen-menu__number">03</span>
-                <span class="fullscreen-menu__text">О нас</span>
+                <span class="fullscreen-menu__text" data-i18n="navAbout">О нас</span>
             </a>
             <a href="#" class="fullscreen-menu__link" data-menu-section="3">
-                <span class="fullscreen-menu__number">04</span>
-                <span class="fullscreen-menu__text">Контакты</span>
+                <span class="fullscreen-menu__text" data-i18n="navContact">Контакты</span>
             </a>
             <a href="#" class="fullscreen-menu__link" data-menu-section="4">
-                <span class="fullscreen-menu__number">05</span>
-                <span class="fullscreen-menu__text">Начать</span>
+                <span class="fullscreen-menu__text" data-i18n="navStart">Начать</span>
             </a>
         </nav>
     </div>
