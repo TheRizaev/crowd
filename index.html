@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>NeoFund - Современная Краудфандинг Платформа</title>
+    <meta name="description" content="Инновационная краудфандинг платформа для любых проектов">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Notification для мобильных устройств -->
+    <div class="mobile-notification">
+        <div class="mobile-notification__content">
+            <div class="mobile-notification__logo">
+                <div class="logo-icon">NF</div>
+                <span>NeoFund</span>
+            </div>
+            <p class="mobile-notification__message">
+                Для лучшего опыта используйте альбомную ориентацию или откройте на большем экране
+            </p>
+        </div>
+    </div>
+
+    <!-- Главная навигация -->
+    <header class="header">
+        <div class="header__container">
+            <a href="#" class="header__logo">
+                <div class="logo-icon">NF</div>
+                <span>NeoFund</span>
+            </a>
+            
+            <button class="header__cta" data-action="start-project">
+                <span>Создать проект</span>
+                <div class="cta__glow"></div>
+            </button>
+            
+            <button class="header__menu-toggle" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Боковая навигация -->
+    <nav class="side-nav">
+        <div class="side-nav__indicator"></div>
+        <ul class="side-nav__list">
+            <li class="side-nav__item active" data-section="0">
+                <span class="side-nav__number">01</span>
+                <span class="side-nav__label">Главная</span>
+            </li>
+            <li class="side-nav__item" data-section="1">
+                <span class="side-nav__number">02</span>
+                <span class="side-nav__label">Проекты</span>
+            </li>
+            <li class="side-nav__item" data-section="2">
+                <span class="side-nav__number">03</span>
+                <span class="side-nav__label">О нас</span>
+            </li>
+            <li class="side-nav__item" data-section="3">
+                <span class="side-nav__number">04</span>
+                <span class="side-nav__label">Контакты</span>
+            </li>
+            <li class="side-nav__item" data-section="4">
+                <span class="side-nav__number">05</span>
+                <span class="side-nav__label">Начать</span>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Основной контент -->
+    <div class="viewport" id="viewport">
+        <div class="sections-container">
+            
+            <!-- Секция 1: Hero -->
+            <section class="section section--active" data-section="0">
+                <div class="section__content">
+                    <div class="hero">
+                        <div class="hero__background">
+                            <div class="neon-circle neon-circle--1"></div>
+                            <div class="neon-circle neon-circle--2"></div>
+                            <div class="neon-circle neon-circle--3"></div>
+                        </div>
+                        
+                        <div class="hero__content">
+                            <h1 class="hero__title">
+                                <span class="hero__title-line" data-animate>Воплоти</span>
+                                <span class="hero__title-line" data-animate>свою мечту</span>
+                                <span class="hero__title-line" data-animate>в реальность</span>
+                            </h1>
+                            
+                            <p class="hero__subtitle" data-animate>
+                                Краудфандинг платформа нового поколения для проектов любого масштаба
+                            </p>
+                            
+                            <div class="hero__actions" data-animate>
+                                <button class="btn btn--primary">
+                                    <span>Создать проект</span>
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </button>
+                                <button class="btn btn--glass">
+                                    <span>Посмотреть проекты</span>
+                                </button>
+                            </div>
+                            
+                            <div class="hero__stats" data-animate>
+                                <div class="stat-card">
+                                    <div class="stat-card__value">5000+</div>
+                                    <div class="stat-card__label">Проектов</div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-card__value">$50M+</div>
+                                    <div class="stat-card__label">Собрано</div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-card__value">150K+</div>
+                                    <div class="stat-card__label">Спонсоров</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="hero__visual">
+                            <div class="glass-card glass-card--float">
+                                <div class="glass-card__glow"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Секция 2: Featured Projects -->
+            <section class="section" data-section="1">
+                <div class="section__content">
+                    <div class="projects">
+                        <h2 class="section-title">Избранные проекты</h2>
+                        
+                        <div class="projects__slider">
+                            <button class="slider-btn slider-btn--prev" aria-label="Previous">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </button>
+                            
+                            <div class="projects__track">
+                                <div class="project-card project-card--left">
+                                    <div class="project-card__image">
+                                        <div class="project-card__category">Технологии</div>
+                                    </div>
+                                    <h3 class="project-card__title">AI Assistant для учебы</h3>
+                                    <p class="project-card__description">Инновационный помощник на базе ИИ</p>
+                                    <div class="project-card__progress">
+                                        <div class="progress-bar">
+                                            <div class="progress-bar__fill" style="width: 75%"></div>
+                                        </div>
+                                        <div class="progress-info">
+                                            <span class="progress-info__funded">$75,000</span>
+                                            <span class="progress-info__goal">из $100,000</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="project-card project-card--center">
+                                    <div class="project-card__image project-card__image--featured">
+                                        <div class="project-card__category">Искусство</div>
+                                    </div>
+                                    <h3 class="project-card__title">Интерактивная выставка</h3>
+                                    <p class="project-card__description">Современное искусство встречает технологии</p>
+                                    <div class="project-card__progress">
+                                        <div class="progress-bar">
+                                            <div class="progress-bar__fill" style="width: 60%"></div>
+                                        </div>
+                                        <div class="progress-info">
+                                            <span class="progress-info__funded">$120,000</span>
+                                            <span class="progress-info__goal">из $200,000</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="project-card project-card--right">
+                                    <div class="project-card__image">
+                                        <div class="project-card__category">Экология</div>
+                                    </div>
+                                    <h3 class="project-card__title">Зеленый город</h3>
+                                    <p class="project-card__description">Проект городского озеленения</p>
+                                    <div class="project-card__progress">
+                                        <div class="progress-bar">
+                                            <div class="progress-bar__fill" style="width: 90%"></div>
+                                        </div>
+                                        <div class="progress-info">
+                                            <span class="progress-info__funded">$45,000</span>
+                                            <span class="progress-info__goal">из $50,000</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <button class="slider-btn slider-btn--next" aria-label="Next">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Секция 3: About -->
+            <section class="section" data-section="2">
+                <div class="section__content">
+                    <div class="about">
+                        <div class="about__decoration">
+                            <div class="neon-shape neon-shape--1"></div>
+                            <div class="neon-shape neon-shape--2"></div>
+                        </div>
+                        
+                        <div class="about__content">
+                            <h2 class="section-title">
+                                Мы верим<br>
+                                в силу<br>
+                                идей
+                            </h2>
+                            
+                            <p class="about__text">
+                                NeoFund — это больше чем платформа. Это сообщество единомышленников, 
+                                которые меняют мир своими идеями.
+                            </p>
+                            
+                            <button class="btn btn--outline">
+                                <span>Узнать больше</span>
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                        
+                        <div class="about__features">
+                            <div class="feature-card">
+                                <div class="feature-card__icon">
+                                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                        <path d="M16 4L20 12L28 14L22 20L24 28L16 24L8 28L10 20L4 14L12 12L16 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                                <h3>Прозрачность</h3>
+                                <p>Полная отчетность на каждом этапе</p>
+                            </div>
+                            
+                            <div class="feature-card">
+                                <div class="feature-card__icon">
+                                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                        <path d="M16 28C22.6274 28 28 22.6274 28 16C28 9.37258 22.6274 4 16 4C9.37258 4 4 9.37258 4 16C4 22.6274 9.37258 28 16 28Z" stroke="currentColor" stroke-width="2"/>
+                                        <path d="M16 12V16L20 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <h3>Безопасность</h3>
+                                <p>Защита средств на всех уровнях</p>
+                            </div>
+                            
+                            <div class="feature-card">
+                                <div class="feature-card__icon">
+                                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                        <path d="M16 20C18.2091 20 20 18.2091 20 16C20 13.7909 18.2091 12 16 12C13.7909 12 12 13.7909 12 16C12 18.2091 13.7909 20 16 20Z" stroke="currentColor" stroke-width="2"/>
+                                        <path d="M16 4V8M16 24V28M28 16H24M8 16H4M24.97 24.97L22.14 22.14M9.86 9.86L7.03 7.03M24.97 7.03L22.14 9.86M9.86 22.14L7.03 24.97" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <h3>Поддержка</h3>
+                                <p>Помощь на каждом шаге</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Секция 4: Contact -->
+            <section class="section" data-section="3">
+                <div class="section__content">
+                    <div class="contact">
+                        <div class="contact__background"></div>
+                        
+                        <div class="contact__modal">
+                            <h2 class="contact__title">Свяжитесь с нами</h2>
+                            
+                            <div class="contact__info">
+                                <a href="mailto:hello@neofund.io" class="contact__link">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                        <path d="M3 4H17C17.55 4 18 4.45 18 5V15C18 15.55 17.55 16 17 16H3C2.45 16 2 15.55 2 15V5C2 4.45 2.45 4 3 4Z" stroke="currentColor" stroke-width="1.5"/>
+                                        <path d="M18 5L10 11L2 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    </svg>
+                                    hello@neofund.io
+                                </a>
+                                
+                                <a href="tel:+74951234567" class="contact__link">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                        <path d="M18 14.5V17C18 17.55 17.55 18 17 18C8.72 18 2 11.28 2 3C2 2.45 2.45 2 3 2H5.5C6.05 2 6.5 2.45 6.5 3C6.5 4.25 6.7 5.45 7.07 6.57C7.18 6.92 7.1 7.31 6.82 7.59L5.62 8.79C6.82 11.28 8.72 13.17 11.21 14.38L12.41 13.18C12.69 12.9 13.08 12.82 13.43 12.93C14.55 13.3 15.75 13.5 17 13.5C17.55 13.5 18 13.95 18 14.5Z" stroke="currentColor" stroke-width="1.5"/>
+                                    </svg>
+                                    +7 495 123-45-67
+                                </a>
+                                
+                                <div class="contact__address">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                        <path d="M10 10C11.1046 10 12 9.10457 12 8C12 6.89543 11.1046 6 10 6C8.89543 6 8 6.89543 8 8C8 9.10457 8.89543 10 10 10Z" stroke="currentColor" stroke-width="1.5"/>
+                                        <path d="M10 18C10 18 16 13 16 8C16 4.68629 13.3137 2 10 2C6.68629 2 4 4.68629 4 8C4 13 10 18 10 18Z" stroke="currentColor" stroke-width="1.5"/>
+                                    </svg>
+                                    Москва, Россия
+                                </div>
+                            </div>
+                            
+                            <div class="contact__social">
+                                <a href="#" class="social-link" aria-label="GitHub">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="social-link" aria-label="Twitter">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="social-link" aria-label="LinkedIn">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+                                        <circle cx="4" cy="4" r="2"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Секция 5: Get Started -->
+            <section class="section" data-section="4">
+                <div class="section__content">
+                    <div class="get-started">
+                        <h2 class="section-title">Начните свой проект</h2>
+                        
+                        <form class="project-form">
+                            <div class="form-group">
+                                <h3 class="form-group__title">Выберите категорию</h3>
+                                <div class="checkbox-grid">
+                                    <label class="checkbox-card">
+                                        <input type="checkbox" name="category" value="tech">
+                                        <span class="checkbox-card__check">
+                                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                                <path d="M13 4L6 11L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                            </svg>
+                                        </span>
+                                        <span class="checkbox-card__label">Технологии</span>
+                                    </label>
+                                    
+                                    <label class="checkbox-card">
+                                        <input type="checkbox" name="category" value="art">
+                                        <span class="checkbox-card__check">
+                                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                                <path d="M13 4L6 11L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                            </svg>
+                                        </span>
+                                        <span class="checkbox-card__label">Искусство</span>
+                                    </label>
+                                    
+                                    <label class="checkbox-card">
+                                        <input type="checkbox" name="category" value="design">
+                                        <span class="checkbox-card__check">
+                                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                                <path d="M13 4L6 11L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                            </svg>
+                                        </span>
+                                        <span class="checkbox-card__label">Дизайн</span>
+                                    </label>
+                                    
+                                    <label class="checkbox-card">
+                                        <input type="checkbox" name="category" value="social">
+                                        <span class="checkbox-card__check">
+                                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                                <path d="M13 4L6 11L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                            </svg>
+                                        </span>
+                                        <span class="checkbox-card__label">Социальное</span>
+                                    </label>
+                                    
+                                    <label class="checkbox-card">
+                                        <input type="checkbox" name="category" value="education">
+                                        <span class="checkbox-card__check">
+                                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                                <path d="M13 4L6 11L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                            </svg>
+                                        </span>
+                                        <span class="checkbox-card__label">Образование</span>
+                                    </label>
+                                    
+                                    <label class="checkbox-card">
+                                        <input type="checkbox" name="category" value="ecology">
+                                        <span class="checkbox-card__check">
+                                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                                <path d="M13 4L6 11L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                            </svg>
+                                        </span>
+                                        <span class="checkbox-card__label">Экология</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <div class="input-row">
+                                    <div class="input-field">
+                                        <input type="text" id="name" required>
+                                        <label for="name">Ваше имя</label>
+                                        <div class="input-field__line"></div>
+                                    </div>
+                                    
+                                    <div class="input-field">
+                                        <input type="email" id="email" required>
+                                        <label for="email">Email</label>
+                                        <div class="input-field__line"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn--primary btn--large">
+                                <span>Отправить заявку</span>
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Полноэкранное меню -->
+    <div class="fullscreen-menu">
+        <button class="fullscreen-menu__close" aria-label="Close menu">
+            <span></span>
+            <span></span>
+        </button>
+        
+        <nav class="fullscreen-menu__nav">
+            <a href="#" class="fullscreen-menu__link" data-menu-section="0">
+                <span class="fullscreen-menu__number">01</span>
+                <span class="fullscreen-menu__text">Главная</span>
+            </a>
+            <a href="#" class="fullscreen-menu__link" data-menu-section="1">
+                <span class="fullscreen-menu__number">02</span>
+                <span class="fullscreen-menu__text">Проекты</span>
+            </a>
+            <a href="#" class="fullscreen-menu__link active" data-menu-section="2">
+                <span class="fullscreen-menu__number">03</span>
+                <span class="fullscreen-menu__text">О нас</span>
+            </a>
+            <a href="#" class="fullscreen-menu__link" data-menu-section="3">
+                <span class="fullscreen-menu__number">04</span>
+                <span class="fullscreen-menu__text">Контакты</span>
+            </a>
+            <a href="#" class="fullscreen-menu__link" data-menu-section="4">
+                <span class="fullscreen-menu__number">05</span>
+                <span class="fullscreen-menu__text">Начать</span>
+            </a>
+        </nav>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
